@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space tourism website | Technology</title>
+    <link rel="stylesheet" href="technology-style/technology.css">
+</head>
+<body>
+    <div id="wrapper">
+
+        <header> <!--logo and nav links-->
+
+            <img src="../assets/shared/logo.svg" alt="" class="main-logo">
+
+            <!--Mobile button-->
+            <button class="menu-toggle" aria-label="Open menu">
+                <img src="../assets/shared/icon-hamburger.svg" alt="" class="icon-hamburger">
+                <img src="../assets/shared/icon-close.svg" alt="" class="icon-close">
+            </button>
+
+            <!--Navigation menu-->
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="../index.html"><span>00</span>  HOME</a></li>
+                    <li><a href="../Destination page/destination.html"><span>01</span>  DESTINATION</a></li>
+                    <li><a href="../crew/crew.html"><span>02</span>  CREW</a></li>
+                    <li><a href="technology.html"><span>03</span>  TECHNOLOGY</a></li>
+                </ul>
+            </nav>
+
+        </header>
+
+        <main id="content-wrapper">
+
+            <section class="page-title">
+                <h2 class="title">
+                    <span>01</span>PICK YOUR DESTINATION
+                </h2>
+            </section>
+
+
+            <section class="content-container">
+
+                <div class="button-container">
+
+                    <button class="switch-btn">1</button>
+                    <button class="switch-btn">2</button>
+                    <button class="switch-btn">3</button>
+
+                </div>
+
+                <div class="text-container">
+
+                    <h2 class="machine-subtitle">THE TERMINOLOGY...</h2>
+                    <h1 class="machine-title">LAUNCH VEHICLE</h1>
+                    <p class="machine-description">A launch vehicle or carrier rocket-propelled vehicle used to carry 
+                        a playload from Earth's surface to space, usually to Earth orbit or beyond. Our WEB-X carrier rocket 
+                        is the most powerful in operation. Standing 150 meters tall, it's quite an awe-inspiring sight on the operation pad!
+                    </p>
+
+                </div>
+
+                <div class="image-container">
+
+                    <picture>
+                        <source 
+                        srcset="../assets/technology/image-launch-vehicle-landscape.jpg" 
+                        media="(max-width: 900px)">
+    
+                        <img 
+                        src="../assets/technology/image-launch-vehicle-portrait.jpg" 
+                        alt="Launch vehicle"
+                        class="responsive-img">
+                    </picture>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="technology.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space tourism website | Destination</title>
+    <link rel="shortcut icon" href="../assets/favicon-32x32.png" type="image/x-icon">
+    <link rel="stylesheet" href="destination%20styles/destination.css">
+</head>
+<body>
+    <div id="wrapper">
+
+        <header> <!--logo and nav links-->
+
+            <img src="../assets/shared/logo.svg" alt="" class="main-logo">
+
+            <!--Mobile button-->
+            <button class="menu-toggle" aria-label="Open menu">
+                <img src="../assets/shared/icon-hamburger.svg" alt="" class="icon-hamburger">
+                <img src="../assets/shared/icon-close.svg" alt="" class="icon-close">
+            </button>
+
+            <!--Navigation menu-->
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="../index.html"><span>00</span>  HOME</a></li>
+                    <li><a href="destination.html"><span>01</span>  DESTINATION</a></li>
+                    <li><a href="../crew/crew.html"><span>02</span>  CREW</a></li>
+                    <li><a href="../technology/technology.html"><span>03</span>  TECHNOLOGY</a></li>
+                </ul>
+            </nav>
+
+        </header> 
+        
+        <main id="content-wrapper">
+
+            <section class="page-title">
+                <h2 class="title">
+                    <span>01</span>PICK YOUR DESTINATION
+                </h2>
+            </section>
+
+            <section class="content-container">
+                    <!--planet image-->
+                <div class="planet-container">
+                    
+                    <img src="../assets/destination/image-moon.webp" alt="Moon's image" class="planet-image">
+                </div>
+
+                <!--Button to switch planet-->
+                <div class="text-button-container">
+
+                    <div class="button-container">
+                        <button class="planet-button active">MOON</button>
+
+                        <button class="planet-button">MARS</button>
+
+                        <button class="planet-button">EUROPA</button>
+
+                        <button class="planet-button">TITAN</button>
+                    </div>
+                    <!--Descriptive text-->
+                    <div class="description-text">
+                        <h1 class="planet-title">MOON</h1>
+                        <p class="planet-description">See our planet as you’ve never seen it before. A perfect relaxing trip away to help 
+                        regain perspective and come back refreshed. While you’re there, take in some history 
+                        by visiting the Luna 2 and Apollo 11 landing sites.</p>
+
+                        <div class="avrg-time">
+                            <div class="distance">
+                                <h3>AVG. DISTANCE</h3>
+                                <p>384,400 KM</p>
+                            </div>
+
+                            <div class="distance">
+                                <h3>EST. TRAVEL TIME</h3>
+                                <p>3 DAYS</p>
+                            </div>                            
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="destination.js"></script>
+</body>
+</html>

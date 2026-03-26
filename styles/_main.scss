@@ -1,0 +1,156 @@
+@use "variables" as *;
+
+main#content-wrapper { //main disposition
+    width: 100%;
+    
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    color: $white;
+
+    section.content-container { //content disposition
+        width: 80%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        
+        div.text-content {
+            width: 50%;
+
+            p.title {
+                font-family: $barlow-condensed;
+                font-size: 28px;
+                letter-spacing: 4px;
+                color: $blue-300;
+                font-weight: 400;
+            }
+
+            h1 {
+                font-family: $bellefair;
+                font-size: 144px;
+                color: $white;
+            }
+
+            p.paragraph {
+                font-family: $barlow-regular;
+                font-size: 18px;
+                line-height: 180%;
+                color: $blue-300;
+            }
+        }
+
+        div.big-button { //styling the button
+            padding: 4rem;
+            &:hover {
+                background-color: rgba(255, 255, 255, 0.15); 
+                backdrop-filter: blur(12px);
+                border-radius: 50%;
+                cursor: pointer;
+            }
+            a {
+                text-decoration: none;
+                display: block;
+                background-color: $white;
+                padding: 6rem 2.5rem;
+                border-radius: 50%;
+                color: $blue-900;
+                font-weight: $barlow-regular;
+                font-size: 28px;
+                letter-spacing: 4px;
+
+                &:hover {
+                background-color: rgba(255, 255, 255, 0.5); 
+                backdrop-filter: blur(1px);                    
+                }
+            }
+        }
+
+
+    }
+}
+
+@media screen and (min-width: 901px) and (max-width: 970px) { //for small laptop and small desktop screen
+    
+
+body {
+    height: 100vh;
+
+}
+div.big-button {
+    position: relative;
+    left: 50px
+}
+}
+
+
+@media screen and (min-width: 671px) and (max-width: 900px) { //for tablet
+    main#content-wrapper {
+        align-items: center;
+        justify-content: center;
+        
+
+        
+
+        section.content-container {
+            width: 100%;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            div.text-content {
+                width: 80%;
+                text-align: center;
+
+                
+            }
+
+            div.big-button {
+                padding: 2rem;
+
+                a {
+                    font-size: 20px;
+                    padding: 4rem 1rem;
+                }
+            }
+        }
+    }
+}
+
+@media (min-width: 350px) and (max-width: 670px) { //for smartphone
+        main#content-wrapper {
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+
+        
+
+        section.content-container {
+            width: 100%;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            div.text-content {
+                width: 90%;
+                text-align: center;
+
+                
+                h1 {
+                
+                font-size: 90px;
+                
+            }
+
+            }
+
+            div.big-button {
+                padding: 2rem;
+
+                a {
+                    font-size: 20px;
+                    padding: 4rem 1rem;
+                }
+            }
+        }
+    }
+}

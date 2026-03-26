@@ -1,0 +1,219 @@
+@use 'variables' as *;
+
+main#content-wrapper {
+    width: 100%;
+
+    section.page-title {
+        width: 100%;
+
+        h2.title {
+            color: $white;
+            font-family: $barlow-condensed;
+            font-weight: 400;
+            font-size: 28px;
+            letter-spacing: 4px;
+            padding-left: 4rem;
+            margin-bottom: 4rem;
+
+            span {
+                margin-right: 0.5em;
+                color: rgb(58,58,58);
+                font-weight: 700;
+            }
+        }    
+}
+
+    section.content-container {
+        width: 100%;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        padding: 0 4rem;
+        padding-bottom: 5rem;
+
+        div.text-button-container {
+            width: 50%;
+
+            div.description-text {
+
+                h2.crew-function {
+                font-family: $bellefair;
+                color: rgb(120, 120, 120);
+                font-weight: 400;
+                font-size: 32px;
+                margin-bottom: 2rem;
+                } 
+
+                h1.crew-name {
+                    font-family: $bellefair;
+                    color: $white;
+                    font-weight: 400;
+                    font-size: 56px;
+                    margin-bottom: 3.5rem;
+                }
+
+                p.crew-description {
+                    font-family: $barlow-regular;
+                    font-weight: 400;
+                    font-size: 18px;
+                    line-height: 180%;
+                    color: $blue-300;
+                    margin-bottom: 12rem;
+                }
+            }
+
+            div.button-container {
+                display: flex;
+                gap: 4rem;
+
+                button.switch-btn {
+                    display: block;
+                    padding: 7px;
+                    border-radius: 50%;
+                    background-color: rgb(58,58,58);
+                    border: none;
+
+                    &:hover {
+                        background-color: rgb(120, 120, 120);
+                        cursor: pointer;
+                        transition: background-color 0.3s ease, transform 0.2s ease;
+                    }
+
+                    &:active {
+                    background-color: rgb(120, 120, 120);
+                    cursor: pointer;
+                    transform: scale(1.2);
+                    }
+
+                    &.active {
+                    background-color: $white;
+                    transform: scale(1.2);
+                    }
+                }
+            }
+        }
+
+        div.crew-image-container {
+            width: 50%;
+                display: flex;
+                justify-content: flex-end;
+
+                img.crew-image {
+                width: 70%;
+
+
+            }
+        }
+    }
+
+}
+
+@media screen and (min-width: 671px) and (max-width: 900px) {
+    body {
+        background-image: url(../../assets/crew/background-crew-tablet.jpg);
+
+
+        main#content-wrapper {
+
+            section.content-container {
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                padding: 2rem 4rem;
+
+                div.text-button-container {
+                    width: 100%;
+
+                    div.description-text {
+                        text-align: center;
+
+                        h2.crew-function {
+                            margin-bottom: 1rem;
+                        }
+
+                        h1.crew-name {
+                            margin-bottom: 2rem;
+                        }
+
+                        p.crew-description {
+                            margin-bottom: 3rem;
+                        }
+                    }
+
+                    div.button-container {
+                        gap: 2rem;
+                        justify-content: center;
+                        margin-bottom: 4rem;
+                    }
+                }
+
+                div.crew-image-container {
+                    width: 100%;
+                    justify-content: center;
+
+
+                }
+            }
+
+
+        }
+    }
+
+}
+
+@media screen and (min-width: 350px) and (max-width: 670px) {
+    body {
+        background-image: url(../../assets/crew/background-crew-mobile.jpg);
+
+
+        main#content-wrapper {
+            margin-top: 4rem;
+
+
+
+
+            section.content-container {
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                padding: 0;
+                
+
+                div.text-button-container {
+                    width: 100%;
+
+                    div.description-text {
+                        text-align: center;
+
+                        h2.crew-function {
+                            margin-bottom: 1rem;
+                        }
+
+                        h1.crew-name {
+                            margin-bottom: 2rem;
+                        }
+
+                        p.crew-description {
+                            margin-bottom: 3rem;
+                        }
+                    }
+
+                    div.button-container {
+                        gap: 2rem;
+                        justify-content: center;
+                        margin-bottom: 4rem;
+                    }
+                }
+
+                div.crew-image-container {
+                    width: 100%;
+                    justify-content: center;
+
+
+                }
+            }
+
+
+        }
+    }    
+}
