@@ -60,14 +60,26 @@ header nav.nav-links ul li a {
   color: rgb(255, 255, 255);
   text-decoration: none;
   font-weight: 100;
+  position: relative;
+  padding-bottom: 1.8rem;
+  transition: color 0.3s ease;
 }
 header nav.nav-links ul li a span {
   font-weight: 400;
   margin-right: 10px;
 }
-header nav.nav-links ul li a:hover {
-  border-bottom: 3px solid rgb(255, 255, 255);
-  padding-bottom: 1.8rem;
+header nav.nav-links ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 3px;
+  background-color: rgb(255, 255, 255);
+  transition: width 0.3s ease;
+}
+header nav.nav-links ul li a:hover::after {
+  width: 100%;
 }
 
 .menu-toggle {
@@ -215,6 +227,9 @@ main#content-wrapper section.content-container div.text-content h1 {
   font-family: "Bellefair", serif;
   font-size: 144px;
   color: rgb(255, 255, 255);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 main#content-wrapper section.content-container div.text-content p.paragraph {
   font-family: "Barlow", sans-serif;
@@ -224,11 +239,13 @@ main#content-wrapper section.content-container div.text-content p.paragraph {
 }
 main#content-wrapper section.content-container div.big-button {
   padding: 4rem;
+  border-radius: 50%;
+  transition: background-color 0.4s ease, backdrop-filter 0.4s ease, transform 0.4s ease;
 }
 main#content-wrapper section.content-container div.big-button:hover {
-  background-color: rgba(255, 255, 255, 0.15);
+  background-color: rgba(255, 255, 255, 0.12);
   backdrop-filter: blur(12px);
-  border-radius: 50%;
+  transform: scale(1.05);
   cursor: pointer;
 }
 main#content-wrapper section.content-container div.big-button a {
@@ -241,10 +258,12 @@ main#content-wrapper section.content-container div.big-button a {
   font-weight: "Barlow", sans-serif;
   font-size: 28px;
   letter-spacing: 4px;
+  transition: background-color 0.35s ease, transform 0.35s ease, box-shadow 0.35s ease;
 }
 main#content-wrapper section.content-container div.big-button a:hover {
-  background-color: rgba(255, 255, 255, 0.5);
-  backdrop-filter: blur(1px);
+  background-color: rgba(255, 255, 255, 0.85);
+  transform: scale(1.03);
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.25);
 }
 
 @media screen and (min-width: 901px) and (max-width: 970px) {
@@ -294,9 +313,6 @@ main#content-wrapper section.content-container div.big-button a:hover {
   main#content-wrapper section.content-container div.text-content {
     width: 90%;
     text-align: center;
-  }
-  main#content-wrapper section.content-container div.text-content h1 {
-    font-size: 90px;
   }
   main#content-wrapper section.content-container div.big-button {
     padding: 2rem;

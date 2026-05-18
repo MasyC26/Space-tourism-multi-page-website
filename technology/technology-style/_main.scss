@@ -127,6 +127,18 @@ main#content-wrapper {
             }
         }
     }
+
+.fade-out {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.fade-in {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
 }
 
 @media screen and (min-width: 350px) and (max-width: 670px) {

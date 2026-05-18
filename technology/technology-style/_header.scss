@@ -8,7 +8,7 @@ header {
     padding: 2rem 4rem;
     padding-right: 0;
     position: relative;
-    
+    margin-bottom: 100px;
     
     &::before { //decorative lines
         content: "";
@@ -46,15 +46,32 @@ header {
                     color: $white;
                     text-decoration: none;
                     font-weight: 100;
+                    position: relative;
+                    padding-bottom: 1.8rem;
+
+                    transition: color 0.3s ease;
 
                     span {
                         font-weight: 400;
                         margin-right: 10px;
                     }
 
-                    &:hover { // links state
-                        border-bottom: 3px solid $white; 
-                        padding-bottom: 1.8rem;
+                    &::after {
+                        content: "";
+                        position: absolute;
+                        left: 0;
+                        bottom: 0;
+                        width: 0%;
+                        height: 3px;
+                        background-color: $white;
+
+                        transition: width 0.3s ease;
+                    }
+
+
+
+                    &:hover::after {
+                        width: 100%;
                     }
                 }
             }
@@ -81,7 +98,7 @@ header {
     }
 }
 
-@media screen and (max-width: 1181px) {
+@media screen and (max-width: 1181px) { //taking off the decorative line for small desktop screen and small laptop
     header::before {
         display: none;
     }
@@ -90,13 +107,16 @@ header {
 
 
 
-@media screen and (min-width: 671px) and (max-width: 900px) {
+@media screen and (min-width: 671px) and (max-width: 900px) { //for tablet
 
-
+    body {
+    background-image: url(../assets/home/background-home-tablet.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
 
     
     div#wrapper {
-        
+        height: 100vh;
 
         header {
             padding: 0;
@@ -120,10 +140,10 @@ header {
         }
     }
     }
+}
 
 
-/* ===== MOBILE NAVIGATION (350px → 670px) ===== */
-@media (min-width: 350px) and (max-width: 670px) {
+@media (min-width: 350px) and (max-width: 670px) { //for smartphone
 
     header {
         position: relative;
@@ -144,10 +164,14 @@ header {
         z-index: 1001;
     }
 
-    
-
-    
     /* hidden menu */
+    body {
+    background-image: url(../assets/home/background-home-mobile.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    }
+    
+    
     nav.nav-links {
         position: fixed;
         top: 0;

@@ -16,13 +16,13 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             function: "PILOT",
             name: "VICTOR GLOVER",
-            description: "Pilot on the first operational flight of the SpaceX Crew Dragon to the International Space Station. Glover is a commander in the US.Navy where he pilots an F/A-18.He was a crew member of Expedition 64, and served as a system flight engineer.",
+            description: "Pilot on the first operational flight of the SpaceX Crew Dragon to the International Space Station. Glover is a commander in the US.Navy where he pilots an F/A-18. He was a crew member of Expedition 64, and served as a system flight engineer.",
             image: "../assets/crew/image-victor-glover.webp"
         },
         {
             function: "FLIGHT ENGINEER",
             name: "ANOUSHEH ANSARI",
-            description: "Anousheh Ansari is an Iranian American engineer and co-founder of Prodea Systems. Ansari was the fourth self-funded space tourist, the first self-funded woman to fly to the ISS, and the first Iranian in Space",
+            description: "Anousheh Ansari is an Iranian American engineer and co-founder of Prodea Systems. Ansari was the fourth self-funded space tourist, the first self-funded woman to fly to the ISS, and the first Iranian in Space.",
             image: "../assets/crew/image-anousheh-ansari.webp"
         }
     ];
@@ -33,29 +33,54 @@ document.addEventListener("DOMContentLoaded", () => {
     const crewDescription = document.querySelector(".crew-description");
     const crewImage = document.querySelector(".crew-image");
 
+    const elements = [
+        crewFunction,
+        crewName,
+        crewDescription,
+        crewImage
+    ];
+
     function updateCrew(index) {
         const member = crewData[index];
 
-        crewFunction.textContent = member.function;
-        crewName.textContent = member.name;
-        crewDescription.textContent = member.description;
-        crewImage.src = member.image;
+        // FADE OUT
+        elements.forEach(el => {
+            el.classList.remove("fade-in");
+            el.classList.add("fade-out");
+        });
 
-        // Reset active state
+        setTimeout(() => {
+
+            // UPDATE CONTENT
+            crewFunction.textContent = member.function;
+            crewName.textContent = member.name;
+            crewDescription.textContent = member.description;
+            crewImage.src = member.image;
+
+            // FORCE REFLOW (fix Chrome animation bug)
+            void crewName.offsetWidth;
+
+            // FADE IN
+            elements.forEach(el => {
+                el.classList.remove("fade-out");
+                el.classList.add("fade-in");
+            });
+
+        }, 200);
+
+        // ACTIVE STATE
         buttons.forEach(btn => btn.classList.remove("active"));
-
-        // Activate selected
         buttons[index].classList.add("active");
     }
 
-    // Click event
+    // CLICK EVENTS
     buttons.forEach((button, index) => {
         button.addEventListener("click", () => {
             updateCrew(index);
         });
     });
 
-    // Default selection (first member)
+    // DEFAULT SELECTION
     updateCrew(0);
 
 });

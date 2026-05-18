@@ -42,35 +42,48 @@ main#content-wrapper {
 
                 div.button-container {
 
-                    button.planet-button {
-                        border: none;
-                        background: none;
-                        color: $blue-300;
-                        font-family: $barlow-condensed;
-                        letter-spacing: 2px;
-                        font-weight: 400;
-                        font-size: 18px;
-                        
+button.planet-button {
+    border: none;
+    background: none;
+    color: $blue-300;
+    font-family: $barlow-condensed;
+    letter-spacing: 2px;
+    font-weight: 400;
+    font-size: 18px;
+    position: relative;
+    padding-bottom: 0.8rem;
+    cursor: pointer;
 
-                        &:not(:last-child) {
-                            margin-right: 2rem;
-                        }
+    transition: color 0.3s ease;
 
-                        &:hover {
-                            border-bottom: 3px solid $blue-300;
-                            cursor: pointer;
-                        }
+    &:not(:last-child) {
+        margin-right: 2rem;
+    }
 
-                        &:active {
-                            border-bottom: 3px solid $blue-300;
-                            cursor: pointer;                            
-                        }
+    &::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0%;
+        height: 2px;
+        background: $blue-300;
+        transition: width 0.3s ease;
+    }
 
-                        &.active {
-                            border-bottom: 3px solid $white;
-                                                        
-                        }
-                    }
+    &:hover::after {
+        width: 100%;
+    }
+
+    &.active {
+        color: $white;
+
+        &::after {
+            width: 100%;
+            background: $white;
+        }
+    }
+}
                 }
 
                 div.description-text {
@@ -122,6 +135,17 @@ main#content-wrapper {
             }
 
         }
+.fade-out {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.fade-in {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
 }
 
 @media screen and (min-width: 901px) and (max-width: 1050px) { //for small laptop and small desktop screen

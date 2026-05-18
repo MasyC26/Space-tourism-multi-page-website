@@ -29,6 +29,12 @@ main#content-wrapper { //main disposition
                 font-family: $bellefair;
                 font-size: 144px;
                 color: $white;
+                font-weight: 400;
+
+                -webkit-font-smoothing: antialiased;
+                text-rendering: optimizeLegibility;
+                
+
             }
 
             p.paragraph {
@@ -39,31 +45,47 @@ main#content-wrapper { //main disposition
             }
         }
 
-        div.big-button { //styling the button
-            padding: 4rem;
-            &:hover {
-                background-color: rgba(255, 255, 255, 0.15); 
-                backdrop-filter: blur(12px);
-                border-radius: 50%;
-                cursor: pointer;
-            }
-            a {
-                text-decoration: none;
-                display: block;
-                background-color: $white;
-                padding: 6rem 2.5rem;
-                border-radius: 50%;
-                color: $blue-900;
-                font-weight: $barlow-regular;
-                font-size: 28px;
-                letter-spacing: 4px;
+div.big-button {
+    padding: 4rem;
+    border-radius: 50%;
 
-                &:hover {
-                background-color: rgba(255, 255, 255, 0.5); 
-                backdrop-filter: blur(1px);                    
-                }
-            }
+    transition:
+        background-color 0.4s ease,
+        backdrop-filter 0.4s ease,
+        transform 0.4s ease;
+
+    &:hover {
+        background-color: rgba(255, 255, 255, 0.12);
+        backdrop-filter: blur(12px);
+        transform: scale(1.05);
+        cursor: pointer;
+    }
+
+    a {
+        text-decoration: none;
+        display: block;
+        background-color: $white;
+        padding: 6rem 2.5rem;
+        border-radius: 50%;
+        color: $blue-900;
+        font-weight: $barlow-regular;
+        font-size: 28px;
+        letter-spacing: 4px;
+
+        transition:
+            background-color 0.35s ease,
+            transform 0.35s ease,
+            box-shadow 0.35s ease;
+
+        &:hover {
+            background-color: rgba(255, 255, 255, 0.85);
+            transform: scale(1.03);
+
+            box-shadow:
+                0 0 30px rgba(255, 255, 255, 0.25);
         }
+    }
+}
 
 
     }
@@ -135,11 +157,7 @@ div.big-button {
                 text-align: center;
 
                 
-                h1 {
-                
-                font-size: 90px;
-                
-            }
+
 
             }
 
