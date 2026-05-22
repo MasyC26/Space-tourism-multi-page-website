@@ -38,6 +38,10 @@ header::before {
   transform: translateY(-50%);
   z-index: 1;
 }
+header a.home img {
+  position: relative;
+  left: -15px;
+}
 header nav.nav-links {
   background-color: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(12px);
@@ -135,6 +139,10 @@ header nav.nav-links ul li a:hover::after {
   }
   header::before {
     display: none;
+  }
+  header a.home img {
+    position: relative;
+    left: -15px;
   }
   /* hamburger button visible */
   .menu-toggle {
@@ -290,10 +298,10 @@ main#content-wrapper section.content-container div.big-button a:hover {
     width: 80%;
     text-align: center;
   }
-  main#content-wrapper section.content-container div.big-button {
+  main#content-wrapper section.content-container div.text-content div.big-button {
     padding: 2rem;
   }
-  main#content-wrapper section.content-container div.big-button a {
+  main#content-wrapper section.content-container div.text-content div.big-button a {
     font-size: 20px;
     padding: 4rem 1rem;
   }
@@ -313,6 +321,9 @@ main#content-wrapper section.content-container div.big-button a:hover {
   main#content-wrapper section.content-container div.text-content {
     width: 90%;
     text-align: center;
+  }
+  main#content-wrapper section.content-container div.text-content h1 {
+    font-size: 100px;
   }
   main#content-wrapper section.content-container div.big-button {
     padding: 2rem;

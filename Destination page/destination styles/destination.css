@@ -136,6 +136,10 @@ header nav.nav-links ul li a:hover::after {
   header::before {
     display: none;
   }
+  header a.home img {
+    position: relative;
+    left: -15px;
+  }
   /* hamburger button visible */
   .menu-toggle {
     display: block;

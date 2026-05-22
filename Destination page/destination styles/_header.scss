@@ -153,7 +153,15 @@ header {
         &::before {
             display: none; // take off the decorative lane
         }
+
+            a.home {
+        img {
+            position: relative;
+            left: -15px
+        }
     }
+    }
+
 
     /* hamburger button visible */
     .menu-toggle {

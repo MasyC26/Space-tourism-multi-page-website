@@ -6,6 +6,11 @@
   box-sizing: border-box;
 }
 
+html,
+body {
+  overflow-x: hidden;
+}
+
 body {
   background-image: url(../../assets/technology/background-technology-desktop.jpg);
   background-repeat: no-repeat;
@@ -14,7 +19,7 @@ body {
 }
 
 div#wrapper {
-  width: 100vw;
+  width: 100%;
 }
 
 header {
@@ -37,6 +42,10 @@ header::before {
   background: rgba(255, 255, 255, 0.25);
   transform: translateY(-50%);
   z-index: 1;
+}
+header a.home img {
+  position: relative;
+  left: -15px;
 }
 header nav.nav-links {
   background-color: rgba(255, 255, 255, 0.15);
@@ -136,6 +145,10 @@ header nav.nav-links ul li a:hover::after {
   header::before {
     display: none;
   }
+  header a.home img {
+    position: relative;
+    left: -15px;
+  }
   /* hamburger button visible */
   .menu-toggle {
     display: block;
@@ -146,7 +159,7 @@ header nav.nav-links ul li a:hover::after {
   }
   /* hidden menu */
   body {
-    background-image: url(../assets/home/background-home-mobile.jpg);
+    background-image: url(../../assets/technology/background-technology-mobile.jpg);
     background-repeat: no-repeat;
     background-size: cover;
   }

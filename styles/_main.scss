@@ -123,8 +123,6 @@ div.big-button {
                 width: 80%;
                 text-align: center;
 
-                
-            }
 
             div.big-button {
                 padding: 2rem;
@@ -136,6 +134,7 @@ div.big-button {
             }
         }
     }
+}
 }
 
 @media (min-width: 350px) and (max-width: 670px) { //for smartphone
@@ -156,7 +155,9 @@ div.big-button {
                 width: 90%;
                 text-align: center;
 
-                
+                h1 {
+                    font-size: 100px;
+                }
 
 
             }

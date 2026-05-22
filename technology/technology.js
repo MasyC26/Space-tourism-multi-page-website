@@ -1,11 +1,11 @@
-// HEADER NAV (mobile menu toggle)
-const menuToggle = document.querySelector('.menu-toggle');
-const nav = document.querySelector('.nav-links');
+//header nav
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav-links');
 
-menuToggle.addEventListener('click', () => {
-    menuToggle.classList.toggle('open');
-    nav.classList.toggle('open');
-});
+    menuToggle.addEventListener('click', () => {
+        menuToggle.classList.toggle('open');
+        nav.classList.toggle('open');
+    });
 
 
 // TECHNOLOGY DATA
